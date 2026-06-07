@@ -1,0 +1,43 @@
+# --- secrets (NEVER commit) ---
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+# keep the documented examples
+!.env.example
+!**/.env.example
+!**/.env.local.example
+
+# --- dependencies & build output ---
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+**/out/
+*.tsbuildinfo
+next-env.d.ts
+**/next-env.d.ts
+
+# --- deployment / tooling linkage ---
+.vercel/
+**/.vercel/
+
+# --- video production working files (not part of source) ---
+video/
+
+# --- agent / assistant files ---
+.claude/
+**/.claude/
+CLAUDE.md
+**/CLAUDE.md
+AGENTS.md
+**/AGENTS.md
+GEMINI.md
+
+# --- OS / editor cruft ---
+.DS_Store
+**/.DS_Store
+Thumbs.db
+*.log
